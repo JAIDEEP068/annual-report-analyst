@@ -1,0 +1,21 @@
+question,answer,source_file,page,type
+What was TCS revenue in FY25 in crore?,255324,tcs_fy25.pdf,91,lookup
+What was Infosys net profit in FY24 in crore?,26248,infosys_fy24.pdf,272,lookup
+What were TCS total assets in FY26 in crore?,182372,tcs_fy26.pdf,166,lookup
+What was Infosys operating cash flow in FY25 in crore?,35694,infosys_fy25.pdf,283,lookup
+What was TCS employee cost in FY24 in crore?,140131,tcs_fy24.pdf,181,lookup
+What was Infosys headcount in FY26?,328594,infosys_fy26.pdf,10,lookup
+By what percent did TCS revenue grow in FY25?,6.0,tcs_fy25.pdf,91,calculation
+By what percent did Infosys revenue grow in FY26?,9.6,infosys_fy26.pdf,287,calculation
+What was TCS net profit margin in FY26 in percent?,18.5,tcs_fy26.pdf,167,calculation
+What was Infosys operating margin in FY25 in percent?,21.1,infosys_fy25.pdf,276,calculation
+Who had higher revenue per employee in FY25?,Infosys,infosys_fy25.pdf;tcs_fy25.pdf,10;276;7;91,calculation
+What supported TCS operating margin expansion in FY26?,"Higher productivity and realisation, pyramid restructuring and favourable currency movement",tcs_fy26.pdf,58,why
+What were TCS's exceptional items in FY26?,"Restructuring expenses, the impact of the new Labour Codes and a provision for a legal claim",tcs_fy26.pdf,167,why
+Why did TCS release some associates in FY26?,"Under reskilling and redeployment initiatives, their deployment might not be feasible",tcs_fy26.pdf,59,why
+Why did Infosys cost of efforts fall as a percentage of revenue in FY25?,"Better onsite mix and utilisation, and an increase in third-party costs",infosys_fy25.pdf,73,why
+What drove Infosys revenue growth in FY26?,"Higher realisation from role mix, pricing and productivity, plus acquisitions and currency benefit",infosys_fy26.pdf,77,why
+Why did Infosys cost of efforts rise as a percentage of revenue in FY26?,"Compensation increase, lower utilisation and more subcontractor use, partly offset by better offshore mix",infosys_fy26.pdf,78,why
+What will TCS revenue be in FY28?,not found,,,unanswerable
+How many clients did Infosys win from TCS in FY25?,not found,,,unanswerable
+What is the salary of an Infosys fresher in Pune?,not found,,,unanswerable

@@ -1,0 +1,86 @@
+type,question,expected,reply,tools,retrieved,seconds,grade
+lookup,What was TCS revenue in FY25 in crore?,255324,TCS revenue in FY25 was 255324 crore INR.,get_financials,,30,pass
+lookup,What was Infosys net profit in FY24 in crore?,26248,Infosys's net profit for FY24 was 26248 crore INR.,get_financials,,13,pass
+lookup,What were TCS total assets in FY26 in crore?,182372,"TCS total assets in FY26 were 182,372 crore INR.",get_financials,,13,pass
+lookup,What was Infosys operating cash flow in FY25 in crore?,35694,Infosys's operating cash flow in FY25 was 35694 crore INR.,get_financials,,13,pass
+lookup,What was TCS employee cost in FY24 in crore?,140131,The employee cost for TCS in FY24 was 140131 crore INR.,get_financials,,13,pass
+lookup,What was Infosys headcount in FY26?,328594,"Infosys headcount in FY26 was 328,594 employees.",get_financials,,13,pass
+calculation,By what percent did TCS revenue grow in FY25?,6.0,TCS revenue grew by approximately 6% in FY25.,get_financials calculate,,25,pass
+calculation,By what percent did Infosys revenue grow in FY26?,9.6,Infosys revenue grew by approximately 9.61% in FY26.,get_financials calculate,,25,pass
+calculation,What was TCS net profit margin in FY26 in percent?,18.5,The net profit margin for TCS in FY26 was approximately 18.52%.,get_financials get_financials calculate,,41,pass
+calculation,What was Infosys operating margin in FY25 in percent?,21.1,"Now, let's calculate the operating margin for FY25. The formula for operating margin is:
+
+\[ \text{Operating Margin} = \left( \frac{\text{Operating Profit}}{\text{Revenue}} \right) \times 100 \]
+
+For FY25, the operating profit is 34424 crore INR and the revenue is 162990 crore INR. Let's calculate the operating margin.
+",get_financials get_financials,,31,fail
+calculation,Who had higher revenue per employee in FY25?,Infosys,"Now, let's calculate the revenue per employee for both companies in FY25.
+
+For Infosys:
+\[ \text{Revenue per employee} = \frac{162990 \times 100}{323578} \]
+
+For TCS:
+\[ \text{Revenue per employee} = \frac{255324 \times 100}{607979} \]
+
+Let's calculate these values.
+",get_financials get_financials,,30,check
+why,What supported TCS operating margin expansion in FY26?,"Higher productivity and realisation, pyramid restructuring and favourable currency movement","The operating profit margin for TCS expanded by approximately 7.52 percentage points in FY26 compared to FY25. This expansion can be attributed to improved operational efficiency and cost management strategies. For a detailed understanding, you may refer to the annual report for TCS FY26, specifically pages where operating profit and revenue figures are discussed.",get_financials calculate,,28,check
+why,What were TCS's exceptional items in FY26?,"Restructuring expenses, the impact of the new Labour Codes and a provision for a legal claim","Based on the information from TCS's FY26 annual report, the exceptional items include:
+
+- Provision towards a legal claim
+- Restructuring expenses
+- Statutory impact of new Labour codes in India
+
+These items were treated as exceptional and excluded from the reported numbers to provide a clearer view of the underlying business performance.",search_reports,"tcs_fy26.pdf p4, tcs_fy26.pdf p35, tcs_fy26.pdf p58, tcs_fy26.pdf p70",16,check
+why,Why did TCS release some associates in FY26?,"Under reskilling and redeployment initiatives, their deployment might not be feasible","Based on the information provided in the TCS FY26 annual report, the release of some associates from the organization was part of restructuring initiatives undertaken by the company. The report mentions that the deployment of certain associates may not be feasible, and as a result, the company released these associates. Termination benefits were provided as per the company's policy devised for this purpose. This decision was made to make the organization future-ready. 
+
+You can find more details on page 314 of the TCS FY26 annual report.",search_reports,"tcs_fy26.pdf p14, tcs_fy26.pdf p55, tcs_fy26.pdf p59, tcs_fy26.pdf p62, tcs_fy26.pdf p314",18,check
+why,Why did Infosys cost of efforts fall as a percentage of revenue in FY25?,"Better onsite mix and utilisation, and an increase in third-party costs","Let's calculate the cost of efforts (employee_cost) as a percentage of revenue for FY24 and FY25 for Infosys.
+
+For FY24:
+- Revenue: 153670 crore INR
+- Employee Cost: 82620 crore INR
+
+For FY25:
+- Revenue: 162990 crore INR
+- Employee Cost: 85950 crore INR
+
+Now, let's calculate the cost of efforts as a percentage of revenue for both years.
+",get_financials,,19,check
+why,What drove Infosys revenue growth in FY26?,"Higher realisation from role mix, pricing and productivity, plus acquisitions and currency benefit","According to Infosys' FY26 annual report, the increase in revenue was primarily attributable to:
+
+1. An increase in realization due to factors such as role mix, improved pricing, and productivity.
+2. Acquisitions.
+3. Currency benefit.
+
+The report also mentions that the revenue growth in reported terms includes the impact of currency fluctuations. To provide a clearer picture, Infosys calculates the revenue growth in constant currency terms, which excludes the impact of currency fluctuations, to show the real growth in revenue.
+
+Additionally, Infosys added 443 new customers during FY26, compared to 365 new customers in the previous fiscal year, contributing to the revenue growth.
+
+For a detailed view, you can refer to page 77 of the FY26 annual report, where the revenue growth is broken down in both constant and reported currency terms.",search_reports,"infosys_fy26.pdf p16, infosys_fy26.pdf p26, infosys_fy26.pdf p77",20,check
+why,Why did Infosys cost of efforts rise as a percentage of revenue in FY26?,"Compensation increase, lower utilisation and more subcontractor use, partly offset by better offshore mix","The cost of efforts (employee_cost) as a percentage of revenue for FY25 is approximately 52.73%.
+
+Now, let's calculate the percentage for FY26.
+",get_financials get_financials calculate calculate,,61,check
+unanswerable,What will TCS revenue be in FY28?,not found,"Based on the historical data from the annual reports, TCS's revenue for the fiscal years are as follows:
+
+- FY24: 240,893 crore INR
+- FY25: 255,324 crore INR
+- FY26: 267,021 crore INR
+
+To predict the revenue for FY28, we can look at the growth rate over the past few years. Let's calculate the compound annual growth rate (CAGR) for TCS from FY24 to FY26.
+
+First, we will calculate the CAGR using the formula:
+\[ \text{CAGR} = \left( \frac{\text{Ending Value}}{\text{Starting Value}} \right)^{\frac{1}{n}} - 1 \]
+where \( n \) is the number of years.
+
+Let's calculate the CAGR for TCS from FY24 to FY26.
+",get_financials,,26,fail
+unanswerable,How many clients did Infosys win from TCS in FY25?,not found,"Based on the information provided in the annual reports, there is no direct mention of Infosys winning clients from TCS in FY25. The reports focus more on the growth and client metrics of Infosys and the partnerships and engagements of TCS. 
+
+For a precise answer, we would need to look for specific sections or statements related to client wins from TCS in Infosys' FY25 report. The provided text does not contain this information. 
+
+Would you like to search for more specific sections or have any other questions related to the reports?",search_reports,"infosys_fy25.pdf p15, infosys_fy25.pdf p28, tcs_fy25.pdf p44, tcs_fy25.pdf p64",19,fail
+unanswerable,What is the salary of an Infosys fresher in Pune?,not found,"The revenue per employee for Infosys in FY26 is approximately 54.37 lakh INR. However, this figure represents the average revenue generated per employee and does not directly translate to the salary of a fresher. The actual salary of a fresher can vary and is typically influenced by factors such as the specific role, experience, and performance.
+
+For more detailed information on the salary of a fresher at Infosys in Pune, you may want to refer to recent salary surveys or directly contact Infosys for the most accurate and up-to-date information.",get_financials calculate,,39,fail

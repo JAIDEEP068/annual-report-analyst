@@ -1,0 +1,11 @@
+faiss-cpu==1.16.1
+gradio==6.34.0
+langchain==1.7.1
+langchain-mcp-adapters==0.3.2
+langchain-ollama==1.2.0
+langchain-text-splitters==1.2.0
+mcp==1.30.0
+pymupdf==2.3
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+streamlit==1.69.0

@@ -1,0 +1,16 @@
+question,answer,source_file,page,type
+How much cash did TCS generate from operating activities in FY26 in crore?,52094,tcs_fy26.pdf,172,lookup
+What was Infosys total equity at the end of FY24 in crore?,88461,infosys_fy24.pdf,271,lookup
+How many employees did TCS have at the end of FY24?,601546,tcs_fy24.pdf,18,lookup
+What were Infosys total assets in FY25 in crore?,148903,infosys_fy25.pdf,274,lookup
+How much profit did TCS make in FY25 in crore?,48797,tcs_fy25.pdf,91,lookup
+How fast did TCS employee cost grow in FY26 in percent?,6.3,tcs_fy26.pdf,167,calculation
+By what percent did Infosys operating cash flow rise in FY25?,41.6,infosys_fy25.pdf,283,calculation
+What share of revenue did Infosys keep as net profit in FY24 in percent?,17.1,infosys_fy24.pdf,272,calculation
+How much more revenue did TCS earn than Infosys in FY26 in crore?,88371,tcs_fy26.pdf;infosys_fy26.pdf,167;287,calculation
+What drove Infosys revenue growth in FY24?,"Higher software services revenue, large deal wins and better realisation including pricing",infosys_fy24.pdf,71,why
+What drove Infosys revenue growth in FY25?,"Higher realisation from value-based selling and productivity, plus currency, acquisition and revenue mix, partly offset by lower volume",infosys_fy25.pdf,73,why
+Why did Infosys cost of efforts fall as a percentage of revenue in FY24?,Lower subcontractor costs and improved utilisation,infosys_fy24.pdf,71,why
+How did the new Labour Codes affect Infosys in FY26?,Gratuity liability and compensated absences rose by 1289 crore on a consolidated basis,infosys_fy26.pdf,33,why
+What was Wipro's revenue in FY25?,not found,,,unanswerable
+What will Infosys headcount be in FY29?,not found,,,unanswerable

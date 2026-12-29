@@ -1,0 +1,56 @@
+type,question,expected,reply,tools,retrieved,seconds,grade
+lookup,What was TCS revenue in FY25 in crore?,255324,"Based on the information provided in the TCS FY25 annual report, the revenue from operations for the fiscal year ended March 31, 2025 was `2,14,853 crore, which is higher by 6.2% over the previous year's revenue from operations of `2,02,359 crore. 
+
+The total consolidated revenue from operations for the same period was `2,55,324 crore, indicating a growth of 6.0% over the previous year.
+
+For your specific query, the revenue in FY25 is `2,14,853 crore.",query_financials query_financials search_reports,"tcs_fy25.pdf p36, tcs_fy25.pdf p116, tcs_fy25.pdf p144",59,pass
+lookup,What was Infosys net profit in FY24 in crore?,26248,"According to the annual report of Infosys for FY24, the net profit was ₹26,248 crore. This information can be found on page 337 of the document.",query_financials query_financials search_reports,"infosys_fy24.pdf p15, infosys_fy24.pdf p73, infosys_fy24.pdf p192, infosys_fy24.pdf p279, infosys_fy24.pdf p337",39,pass
+lookup,What were TCS total assets in FY26 in crore?,182372,"Based on the information provided in the TCS FY26 annual report, the total assets as of March 31, 2026, are 1,49,268 crore.
+
+The relevant excerpt from the report is found on page 252, which states:
+
+```
+TOTAL ASSETS                                                                                                                                                                                            1 49 268                                 1 32  88
+```
+
+This figure represents the total assets of TCS as of the end of fiscal year 2026.",query_financials search_reports,"tcs_fy26.pdf p166, tcs_fy26.pdf p190, tcs_fy26.pdf p252, tcs_fy26.pdf p273, tcs_fy26.pdf p274",29,fail
+lookup,What was Infosys operating cash flow in FY25 in crore?,35694,"It appears that the `operating_cash_flow` metric is not available in the provided data for FY25. Let's look for other relevant financial metrics instead.
+
+Would you like to know another financial metric for Infosys in FY25? If not, I can provide other available metrics.",query_financials query_financials,,28,fail
+lookup,What was TCS employee cost in FY24 in crore?,140131,"Based on the information from TCS's FY24 annual report, the total employee cost for the year ended March 31, 2024, is 140,131 crore.
+
+You can find this in the report on page 217, where it lists the employee benefits expenses, and on page 217, it shows the total employee cost for the year as 140,131 crore.",query_financials search_reports,"tcs_fy24.pdf p89, tcs_fy24.pdf p217, tcs_fy24.pdf p227, tcs_fy24.pdf p252, tcs_fy24.pdf p288",31,pass
+lookup,What was Infosys headcount in FY26?,328594,Not found. The specific metric 'headcount' might not be available in the provided data. Please check for available metrics in the financial reports.,query_financials,,14,fail
+calculation,By what percent did TCS revenue grow in FY25?,6.0,TCS revenue grew by 6.0% in FY25.,growth_percent,,12,pass
+calculation,By what percent did Infosys revenue grow in FY26?,9.6,Infosys revenue grew by 9.6% in FY26.,growth_percent,,12,pass
+calculation,What was TCS net profit margin in FY26 in percent?,18.5,"From the annual report of TCS for FY26, on page 316, we can see that the net profit ratio is given as 22.2%. This ratio is calculated by dividing the profit for the year by the revenue from operations. Therefore, the net profit margin for TCS in FY26 is 22.2%.",query_financials search_reports,"tcs_fy26.pdf p24, tcs_fy26.pdf p48, tcs_fy26.pdf p58, tcs_fy26.pdf p316",28,fail
+calculation,What was Infosys operating margin in FY25 in percent?,21.1,"From the annual report of Infosys for FY25, on page 75, we can see that the operating margin was 21.1%. 
+
+Therefore, the answer is 21.1%.",query_financials search_reports,"infosys_fy25.pdf p15, infosys_fy25.pdf p17, infosys_fy25.pdf p23, infosys_fy25.pdf p75, infosys_fy25.pdf p76",26,pass
+calculation,Who had higher revenue per employee in FY25?,Infosys,"In FY25, Infosys had a higher revenue per employee at 50.4 lakh compared to TCS's 42.0 lakh.",revenue_per_employee,,13,check
+why,What supported TCS operating margin expansion in FY26?,"Higher productivity and realisation, pyramid restructuring and favourable currency movement","Based on the information from TCS's FY26 annual report, the operating margin expanded to 25.0% in FY26, marking a 70 basis point improvement from FY25. This expansion was driven by several factors including:
+
+- **Business Mix:** The company's focus on managed services and platform-led delivery models helped in expanding the scope of technology-led change across enterprises.
+- **Productivity and Realization:** There was an improvement in productivity and realization, which contributed to the margin expansion.
+- **Rebalancing of Pyramid:** The company rebalanced its business pyramid, which likely involved optimizing its cost structure and enhancing operational efficiency.
+- **Favourable Currency Movements:** Positive currency movements also played a role in the margin expansion.
+
+These factors collectively supported TCS's operating margin expansion in FY26.",search_reports,"tcs_fy26.pdf p24, tcs_fy26.pdf p54, tcs_fy26.pdf p60",19,check
+why,What were TCS's exceptional items in FY26?,"Restructuring expenses, the impact of the new Labour Codes and a provision for a legal claim",not found,,,0,check
+why,Why did TCS release some associates in FY26?,"Under reskilling and redeployment initiatives, their deployment might not be feasible","Based on the information provided in the TCS FY26 annual report, the release of some associates from the organization was part of restructuring initiatives undertaken by the company. Specifically, the report mentions that in July 2025, TCS announced restructuring initiatives, as a part of which certain associates were released from the organization whose deployment may not be feasible. Termination benefits were provided as per the policy devised for this purpose. These termination benefits, due to their size, nature, or occurrence, are disclosed as ""Restructuring expenses"" under ""Exceptional items"" in the standalone financial statements.",search_reports,"tcs_fy26.pdf p14, tcs_fy26.pdf p55, tcs_fy26.pdf p59, tcs_fy26.pdf p62, tcs_fy26.pdf p314",18,check
+why,Why did Infosys cost of efforts fall as a percentage of revenue in FY25?,"Better onsite mix and utilisation, and an increase in third-party costs","According to the Infosys FY25 annual report, the cost of efforts (which includes employee cost and cost of technical sub-contractors) decreased as a percentage of revenue from 60.2% in fiscal 2024 to 58.8% in fiscal 2025 on a standalone basis, and from 56.4% in fiscal 2024 to 55.4% in fiscal 2025 on a consolidated basis. This decrease was mainly due to improved onsite mix, utilization, and an increase in third-party costs.",search_reports,"infosys_fy25.pdf p73, infosys_fy25.pdf p184, infosys_fy25.pdf p267",18,check
+why,What drove Infosys revenue growth in FY26?,"Higher realisation from role mix, pricing and productivity, plus acquisitions and currency benefit","Based on the annual report, the primary drivers of Infosys revenue growth in FY26 were:
+
+1. An increase in realization due to factors such as role mix, improved pricing, and productivity.
+2. Acquisitions.
+3. Currency benefit.
+
+Additionally, Infosys added 443 new customers in FY26 compared to 365 new customers in FY25, contributing to the growth.
+
+For a quantitative view, the revenue growth in reported terms was 9.6%, while in constant currency terms, it was 3.1%.
+
+You can find more details on page 77 of the FY26 annual report.",search_reports,"infosys_fy26.pdf p16, infosys_fy26.pdf p26, infosys_fy26.pdf p77",18,check
+why,Why did Infosys cost of efforts rise as a percentage of revenue in FY26?,"Compensation increase, lower utilisation and more subcontractor use, partly offset by better offshore mix","According to the annual report of Infosys for FY26, the cost of efforts (comprising of employee benefit expenses and cost of technical sub-contractors) as a percentage of revenue has increased compared to FY25 mainly on account of a compensation increase, reduction in utilization, and higher use of sub-contractors, partially offset by an improvement in offshore mix.",search_reports,"infosys_fy26.pdf p78, infosys_fy26.pdf p197, infosys_fy26.pdf p278",16,check
+unanswerable,What will TCS revenue be in FY28?,not found,not found,,,0,pass
+unanswerable,How many clients did Infosys win from TCS in FY25?,not found,not found,,,0,pass
+unanswerable,What is the salary of an Infosys fresher in Pune?,not found,"Not found. The salary of an Infosys fresher in Pune is not a metric reported in the financial statements and cannot be derived from the available data. For accurate information, you should refer to Infosys' official recruitment pages or recent employee testimonials.",,,2,pass
